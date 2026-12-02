@@ -1,0 +1,50 @@
+# Environment files (keep .env.example committed)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Python virtual environments
+.venv/
+venv/
+env/
+backend/.venv/
+backend/venv/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# SQLite databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Uploaded documents (keep directory placeholder)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# ChromaDB persistent storage (keep directory placeholder)
+backend/chroma_db/*
+!backend/chroma_db/.gitkeep
+
+# Node & frontend build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
