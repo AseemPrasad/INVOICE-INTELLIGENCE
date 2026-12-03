@@ -240,7 +240,7 @@ Ensure `backend/.env` exists with your `GROQ_API_KEY` (Section 8), then run:
 cd backend
 python -m venv .venv
 .\.venv\Scripts\pip.exe install -r requirements.txt
-.\.venv\Scripts\uvicorn.exe app.main:app --reload --host 127.0.0.1 --port 8000
+.\.venv\Scripts\uvicorn.exe app.main:app --reload --reload-dir app --host 127.0.0.1 --port 8000
 ```
 
 ```bash
@@ -248,7 +248,7 @@ python -m venv .venv
 cd backend
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
+.venv/bin/uvicorn app.main:app --reload --reload-dir app --host 127.0.0.1 --port 8000
 ```
 
 - Health check: `http://127.0.0.1:8000/`
